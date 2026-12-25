@@ -1,7 +1,7 @@
 # Home Lab Portfolio
 
-### Chase Marshall | Cybersecurity Student | U.S. Air Force Veteran
-**LACC Cybersecurity A.S. (GPA 3.7) | CompTIA Security+ Candidate | Targeting SOC Analyst / IT Support Roles**
+### Chase Marshall | CSU Los Angeles Computer Information Systems Student | U.S. Air Force Veteran
+**LACC Cybersecurity A.S. (GPA 3.7) | CompTIA Security+ | Targeting SOC Analyst / IT Support Roles**
 
 ---
 
@@ -38,5 +38,5 @@
 
 - TryHackMe SEC0 — Passed
 - TryHackMe Cyber Security 101 — Complete
-- CompTIA Security+ (SY0-701) — In progress, exam scheduled Summer 2026
-- LACC Cybersecurity A.S. — GPA 3.7, Expected 2026
+- CompTIA Security+ (SY0-701) — Completed July 2026
+- LACC Cybersecurity A.S. — GPA 3.7, graduated December 2026
